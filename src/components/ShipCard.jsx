@@ -69,10 +69,19 @@ export const ShipCard = ({ ship, capacityThreshold = 100 }) => {
         {/* Top Header Row */}
         <div className="flex justify-between items-start mb-4 gap-2">
           <div className="space-y-1 min-w-0">
-            <h4 className="font-mono text-[10px] text-slate-500 tracking-widest truncate">
-              {ship.registry}
-            </h4>
-            <h3 className="text-lg font-bold font-mono text-slate-800 dark:text-white tracking-wide truncate filter drop-shadow-[0_0_4px_rgba(255,255,255,0.1)]">
+            <div className="flex items-center gap-2">
+              <h4 className="font-mono text-[10px] text-slate-500 tracking-widest truncate">
+                {ship.registry}
+              </h4>
+              {/* Visual HUD signal detail */}
+              <div className="flex gap-0.5 items-end h-2.5 opacity-60" title="Subspace link signal strength">
+                <div className="w-[1.5px] h-[3px] bg-slate-400 dark:bg-slate-500"></div>
+                <div className="w-[1.5px] h-[5px] bg-slate-400 dark:bg-slate-500"></div>
+                <div className="w-[1.5px] h-[7px] bg-cyan-500 dark:bg-cyan-400"></div>
+                <div className="w-[1.5px] h-[9px] bg-cyan-500 dark:bg-cyan-400"></div>
+              </div>
+            </div>
+            <h3 className="text-lg font-bold font-hud text-slate-800 dark:text-white tracking-wide truncate uppercase">
               {ship.name}
             </h3>
           </div>
@@ -82,7 +91,7 @@ export const ShipCard = ({ ship, capacityThreshold = 100 }) => {
               {statusInfo.text}
             </span>
             {isCritical && (
-              <span className="inline-flex items-center gap-1 text-[9px] px-2 py-0.5 bg-red-600 text-white rounded font-mono font-black tracking-wider shadow-[0_0_8px_rgba(239,68,68,0.4)] animate-pulse">
+              <span className="inline-flex items-center gap-1 text-[9px] px-2 py-0.5 bg-red-650 text-white rounded font-mono font-black tracking-wider shadow-[0_0_8px_rgba(255,0,85,0.4)] animate-pulse">
                 <ShieldAlert size={10} />
                 CRITICAL CORE
               </span>

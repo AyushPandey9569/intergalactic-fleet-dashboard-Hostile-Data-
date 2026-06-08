@@ -184,11 +184,17 @@ export const Dashboard = ({ darkMode, setDarkMode }) => {
   };
 
   return (
-    <div className="flex min-h-screen bg-slate-50 dark:bg-cyber-dark text-slate-800 dark:text-slate-100 overflow-x-hidden font-mono relative transition-colors duration-300">
+    <div className="flex min-h-screen bg-slate-50 dark:bg-cyber-dark text-slate-800 dark:text-slate-100 overflow-x-hidden relative transition-colors duration-300">
       
       {/* Background cyber grid & scanner line overlay */}
       <div className="fixed inset-0 grid-bg opacity-10 dark:opacity-20 pointer-events-none z-0"></div>
       <div className="fixed inset-0 bg-gradient-to-tr from-slate-100 via-sky-50 to-indigo-100/30 dark:from-black dark:via-cyber-dark dark:to-slate-900/50 pointer-events-none z-0"></div>
+
+      {/* Sci-fi ambient glow floating orbs */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none z-0">
+        <div className="ambient-glow-1"></div>
+        <div className="ambient-glow-2"></div>
+      </div>
 
       {/* ----------------- SIDEBAR ----------------- */}
       <aside

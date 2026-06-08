@@ -104,13 +104,13 @@ export const FleetAnalytics = ({ ships = [] }) => {
                 stroke="#475569" 
                 fontSize={10} 
                 tickLine={false} 
-                fontFamily="monospace"
+                fontFamily="Share Tech Mono"
               />
               <YAxis 
                 stroke="#475569" 
                 fontSize={10} 
                 tickLine={false} 
-                fontFamily="monospace"
+                fontFamily="Share Tech Mono"
                 allowDecimals={false}
               />
               <Tooltip content={<CustomTooltip />} cursor={{ fill: 'rgba(0, 240, 255, 0.03)' }} />
@@ -162,7 +162,7 @@ export const FleetAnalytics = ({ ships = [] }) => {
                 height={36} 
                 iconSize={8}
                 iconType="circle"
-                wrapperStyle={{ fontSize: '10px', fontFamily: 'monospace', color: '#94a3b8' }}
+                wrapperStyle={{ fontSize: '10px', fontFamily: 'Share Tech Mono', color: '#94a3b8' }}
               />
             </PieChart>
           </ResponsiveContainer>
