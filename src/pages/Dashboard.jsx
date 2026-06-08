@@ -564,9 +564,9 @@ export const Dashboard = ({ darkMode, setDarkMode }) => {
                     >
                       {logs.map((log, index) => {
                         let textClass = 'text-slate-700 dark:text-slate-300';
-                        if (log.type === 'WARN') textClass = 'text-red-650 dark:text-red-400 font-bold';
-                        if (log.type === 'SYSTEM') textClass = 'text-yellow-650 dark:text-yellow-400';
-                        if (log.type === 'SYNC') textClass = 'text-cyan-650 dark:text-cyan-400';
+                        if (log.type === 'WARN') textClass = 'text-red-600 dark:text-red-400 font-bold';
+                        if (log.type === 'SYSTEM') textClass = 'text-amber-600 dark:text-yellow-400';
+                        if (log.type === 'SYNC') textClass = 'text-cyan-600 dark:text-cyan-400';
                         return (
                           <div key={index} className="flex gap-2.5 items-start">
                             <span className="text-slate-500 dark:text-slate-600 shrink-0">[{log.time}]</span>
@@ -667,10 +667,10 @@ export const Dashboard = ({ darkMode, setDarkMode }) => {
                     {/* Parameter 1: Critical Capacity Threshold Slider */}
                     <div className="space-y-3">
                       <div className="flex justify-between items-center">
-                        <label className="text-xs font-bold text-slate-650 dark:text-slate-300 uppercase tracking-wide">
+                        <label className="text-xs font-bold text-slate-600 dark:text-slate-300 uppercase tracking-wide">
                           Critical Core Passenger Capacity
                         </label>
-                        <span className="text-xs px-2.5 py-1 bg-cyan-500/10 text-cyan-650 dark:text-cyan-400 border border-cyan-200 dark:border-cyan-500/20 rounded font-bold">
+                        <span className="text-xs px-2.5 py-1 bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 border border-cyan-200 dark:border-cyan-500/20 rounded font-bold">
                           {capacityThreshold} Units
                         </span>
                       </div>
@@ -701,7 +701,7 @@ export const Dashboard = ({ darkMode, setDarkMode }) => {
                           type="checkbox"
                           checked={autoVent}
                           onChange={(e) => setAutoVent(e.target.checked)}
-                          className="w-9 h-5 rounded-full bg-slate-200 dark:bg-slate-900 appearance-none checked:bg-cyan-500 cursor-pointer transition-all border border-slate-300 dark:border-slate-800 relative after:content-[''] after:w-4 after:h-4 after:rounded-full after:bg-slate-450 dark:after:bg-slate-600 checked:after:bg-white after:absolute after:top-0.5 after:left-0.5 checked:after:left-4.5 after:transition-all"
+                          className="w-9 h-5 rounded-full bg-slate-200 dark:bg-slate-900 appearance-none checked:bg-cyan-500 cursor-pointer transition-all border border-slate-300 dark:border-slate-800 relative after:content-[''] after:w-4 after:h-4 after:rounded-full after:bg-slate-400 dark:after:bg-slate-600 checked:after:bg-white after:absolute after:top-0.5 after:left-0.5 checked:after:left-4.5 after:transition-all"
                         />
                       </div>
 
@@ -715,7 +715,7 @@ export const Dashboard = ({ darkMode, setDarkMode }) => {
                           type="checkbox"
                           checked={securityScan}
                           onChange={(e) => setSecurityScan(e.target.checked)}
-                          className="w-9 h-5 rounded-full bg-slate-200 dark:bg-slate-900 appearance-none checked:bg-cyan-500 cursor-pointer transition-all border border-slate-300 dark:border-slate-800 relative after:content-[''] after:w-4 after:h-4 after:rounded-full after:bg-slate-450 dark:after:bg-slate-600 checked:after:bg-white after:absolute after:top-0.5 after:left-0.5 checked:after:left-4.5 after:transition-all"
+                          className="w-9 h-5 rounded-full bg-slate-200 dark:bg-slate-900 appearance-none checked:bg-cyan-500 cursor-pointer transition-all border border-slate-300 dark:border-slate-800 relative after:content-[''] after:w-4 after:h-4 after:rounded-full after:bg-slate-400 dark:after:bg-slate-600 checked:after:bg-white after:absolute after:top-0.5 after:left-0.5 checked:after:left-4.5 after:transition-all"
                         />
                       </div>
 
