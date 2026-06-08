@@ -224,8 +224,8 @@ export const Dashboard = ({ darkMode, setDarkMode }) => {
             onClick={() => { setActiveView('registry'); setSidebarOpen(false); }}
             className={`w-full flex items-center gap-3 px-4 py-3 rounded-xl text-left text-xs font-semibold tracking-wider transition-all cursor-pointer ${
               activeView === 'registry'
-                ? 'bg-cyan-500/10 border border-cyan-500/30 text-cyan-600 dark:text-cyan-400 shadow-[0_0_12px_rgba(0,240,255,0.1)]'
-                : 'hover:bg-slate-100 dark:hover:bg-slate-900/40 text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 border border-transparent hover:border-slate-200 dark:hover:border-slate-800/40'
+                ? 'bg-cyan-500/10 border border-cyan-500/30 text-cyan-700 dark:text-cyan-400 shadow-[0_0_12px_rgba(0,240,255,0.1)]'
+                : 'hover:bg-slate-100 dark:hover:bg-slate-900/40 text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 border border-transparent hover:border-slate-200 dark:hover:border-slate-800/40'
             }`}
           >
             <Layers size={16} />
@@ -236,8 +236,8 @@ export const Dashboard = ({ darkMode, setDarkMode }) => {
             onClick={() => { setActiveView('maps'); setSidebarOpen(false); }}
             className={`w-full flex items-center gap-3 px-4 py-3 rounded-xl text-left text-xs font-semibold tracking-wider transition-all cursor-pointer ${
               activeView === 'maps'
-                ? 'bg-cyan-500/10 border border-cyan-500/30 text-cyan-600 dark:text-cyan-400 shadow-[0_0_12px_rgba(0,240,255,0.1)]'
-                : 'hover:bg-slate-100 dark:hover:bg-slate-900/40 text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 border border-transparent hover:border-slate-200 dark:hover:border-slate-800/40'
+                ? 'bg-cyan-500/10 border border-cyan-500/30 text-cyan-700 dark:text-cyan-400 shadow-[0_0_12px_rgba(0,240,255,0.1)]'
+                : 'hover:bg-slate-100 dark:hover:bg-slate-900/40 text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 border border-transparent hover:border-slate-200 dark:hover:border-slate-800/40'
             }`}
           >
             <Compass size={16} />
@@ -248,8 +248,8 @@ export const Dashboard = ({ darkMode, setDarkMode }) => {
             onClick={() => { setActiveView('telemetry'); setSidebarOpen(false); }}
             className={`w-full flex items-center gap-3 px-4 py-3 rounded-xl text-left text-xs font-semibold tracking-wider transition-all cursor-pointer ${
               activeView === 'telemetry'
-                ? 'bg-cyan-500/10 border border-cyan-500/30 text-cyan-600 dark:text-cyan-400 shadow-[0_0_12px_rgba(0,240,255,0.1)]'
-                : 'hover:bg-slate-100 dark:hover:bg-slate-900/40 text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 border border-transparent hover:border-slate-200 dark:hover:border-slate-800/40'
+                ? 'bg-cyan-500/10 border border-cyan-500/30 text-cyan-700 dark:text-cyan-400 shadow-[0_0_12px_rgba(0,240,255,0.1)]'
+                : 'hover:bg-slate-100 dark:hover:bg-slate-900/40 text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 border border-transparent hover:border-slate-200 dark:hover:border-slate-800/40'
             }`}
           >
             <Activity size={16} />
@@ -260,8 +260,8 @@ export const Dashboard = ({ darkMode, setDarkMode }) => {
             onClick={() => { setActiveView('parameters'); setSidebarOpen(false); }}
             className={`w-full flex items-center gap-3 px-4 py-3 rounded-xl text-left text-xs font-semibold tracking-wider transition-all cursor-pointer ${
               activeView === 'parameters'
-                ? 'bg-cyan-500/10 border border-cyan-500/30 text-cyan-600 dark:text-cyan-400 shadow-[0_0_12px_rgba(0,240,255,0.1)]'
-                : 'hover:bg-slate-100 dark:hover:bg-slate-900/40 text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 border border-transparent hover:border-slate-200 dark:hover:border-slate-800/40'
+                ? 'bg-cyan-500/10 border border-cyan-500/30 text-cyan-700 dark:text-cyan-400 shadow-[0_0_12px_rgba(0,240,255,0.1)]'
+                : 'hover:bg-slate-100 dark:hover:bg-slate-900/40 text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 border border-transparent hover:border-slate-200 dark:hover:border-slate-800/40'
             }`}
           >
             <Settings size={16} />
@@ -272,7 +272,7 @@ export const Dashboard = ({ darkMode, setDarkMode }) => {
         {/* Telemetry Status Panel at Sidebar Bottom */}
         <div className="absolute bottom-6 left-4 right-4 p-4 rounded-xl border border-slate-200 dark:border-slate-900 bg-slate-50/50 dark:bg-slate-950/45 space-y-3">
           <div className="flex justify-between items-center text-[10px]">
-            <span className="text-slate-500 dark:text-slate-400 flex items-center gap-1">
+            <span className="text-slate-600 dark:text-slate-400 flex items-center gap-1">
               <Database size={10} /> Database Link
             </span>
             <span className="text-emerald-600 dark:text-emerald-400 font-bold flex items-center gap-1">
@@ -282,7 +282,7 @@ export const Dashboard = ({ darkMode, setDarkMode }) => {
           </div>
 
           <div className="flex justify-between items-center text-[10px]">
-            <span className="text-slate-500 dark:text-slate-400 flex items-center gap-1">
+            <span className="text-slate-600 dark:text-slate-400 flex items-center gap-1">
               <Radio size={10} /> Subspace Beacon
             </span>
             <span className="text-cyan-600 dark:text-cyan-400 font-bold uppercase">Solaris II</span>
@@ -291,7 +291,7 @@ export const Dashboard = ({ darkMode, setDarkMode }) => {
           {/* Mini Health indicator */}
           <div className="space-y-1.5 pt-2 border-t border-slate-200 dark:border-slate-900/80">
             <div className="flex justify-between text-[9px]">
-              <span className="text-slate-500 dark:text-slate-400">FLEET INTEGRITY</span>
+              <span className="text-slate-650 dark:text-slate-400">FLEET INTEGRITY</span>
               <span className={fleetHealth > 75 ? "text-emerald-600 dark:text-emerald-400" : "text-amber-600 dark:text-amber-400 font-bold"}>
                 {fleetHealth}%
               </span>

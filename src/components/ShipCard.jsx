@@ -102,22 +102,22 @@ export const ShipCard = ({ ship, capacityThreshold = 100 }) => {
         {/* Description / Sector Detail */}
         <div className="bg-slate-50 dark:bg-slate-950/45 border border-slate-200 dark:border-slate-900 rounded-xl p-3 mb-5 flex items-center justify-between">
           <div className="flex items-center gap-2 min-w-0">
-            <Compass size={14} className="text-slate-500 shrink-0" />
-            <span className="font-mono text-xs text-slate-600 dark:text-slate-400 truncate">
-              Sector: <span className="text-cyan-600 dark:text-cyan-400 font-semibold">{ship.origin}</span>
+            <Compass size={14} className="text-slate-500 dark:text-slate-400 shrink-0" />
+            <span className="font-mono text-xs text-slate-655 dark:text-slate-400 truncate">
+              Sector: <span className="text-cyan-700 dark:text-cyan-400 font-semibold">{ship.origin}</span>
             </span>
           </div>
           <div className="flex items-center gap-1.5 shrink-0">
-            <Anchor size={12} className="text-slate-500" />
-            <span className="font-mono text-[10px] text-slate-500">{ship.shipClass}</span>
+            <Anchor size={12} className="text-slate-500 dark:text-slate-400" />
+            <span className="font-mono text-[10px] text-slate-600 dark:text-slate-400">{ship.shipClass}</span>
           </div>
         </div>
 
         {/* Technical Details Grid */}
-        <div className="space-y-3 font-mono text-xs text-slate-600 dark:text-slate-300">
+        <div className="space-y-3 font-mono text-xs text-slate-655 dark:text-slate-300">
           {/* Engine Core Type */}
           <div className="flex justify-between items-center py-1 border-b border-slate-100 dark:border-slate-900/60">
-            <span className="text-slate-500 flex items-center gap-1.5">
+            <span className="text-slate-600 dark:text-slate-450 flex items-center gap-1.5">
               <Cpu size={14} /> Core Type
             </span>
             <span className={`text-[10px] px-2 py-0.5 rounded border uppercase font-semibold tracking-wider ${coreColorClass}`}>
@@ -127,20 +127,20 @@ export const ShipCard = ({ ship, capacityThreshold = 100 }) => {
 
           {/* Passenger/Crew Capacity */}
           <div className="flex justify-between items-center py-1 border-b border-slate-100 dark:border-slate-900/60">
-            <span className="text-slate-500 flex items-center gap-1.5">
+            <span className="text-slate-600 dark:text-slate-450 flex items-center gap-1.5">
               <Users size={14} /> Capacity
             </span>
-            <span className="font-semibold text-slate-700 dark:text-slate-200">
+            <span className="font-semibold text-slate-800 dark:text-slate-200">
               {ship.capacity === 0 ? "Variable / Classified" : `${ship.capacity.toLocaleString()} Units`}
             </span>
           </div>
 
           {/* Manufacture Date / Era */}
           <div className="flex justify-between items-center py-1">
-            <span className="text-slate-500 flex items-center gap-1.5">
+            <span className="text-slate-600 dark:text-slate-450 flex items-center gap-1.5">
               <Calendar size={14} /> Built Era
             </span>
-            <span className="text-slate-600 dark:text-slate-400">
+            <span className="text-slate-700 dark:text-slate-400">
               {ship.manufactureDate}
             </span>
           </div>
@@ -149,13 +149,13 @@ export const ShipCard = ({ ship, capacityThreshold = 100 }) => {
 
       {/* Card Footer */}
       <div className="flex justify-between items-center mt-6 pt-4 border-t border-slate-100 dark:border-slate-900">
-        <span className="font-mono text-[10px] text-slate-500 dark:text-slate-400 uppercase tracking-widest flex items-center gap-1">
+        <span className="font-mono text-[10px] text-slate-600 dark:text-slate-400 uppercase tracking-widest flex items-center gap-1">
           <Activity size={10} className={isCritical ? "text-red-500" : "text-cyan-600 dark:text-cyan-400"} />
           Value Rating
         </span>
         <div className="flex items-center gap-1.5">
-          <Coins size={14} className="text-amber-500 dark:text-amber-400 shrink-0" />
-          <span className="font-mono font-bold text-amber-500 dark:text-amber-400 text-sm">
+          <Coins size={14} className="text-amber-600 dark:text-amber-400 shrink-0" />
+          <span className="font-mono font-bold text-amber-700 dark:text-amber-400 text-sm">
             {formatPrice(ship.price)}
           </span>
         </div>
